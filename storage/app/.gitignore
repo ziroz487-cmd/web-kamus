@@ -2,3 +2,7 @@
 !private/
 !public/
 !.gitignore
+
+!/Data/
+/Data/*
+!/Data/kosakata_lengkap.json
